@@ -1,0 +1,125 @@
+* {
+    box-sizing: border-box
+}
+
+html,
+body {
+    height: 100%
+}
+
+body {
+    margin: 0;
+    font-family: Inter, system-ui, Segoe UI, Roboto, "Helvetica Neue", Arial;
+    background: linear-gradient(180deg, #e0e5ec 0%, #657ba8 100%);
+    color: #e6eef8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 28px;
+}
+
+.container {
+    width: 100%;
+    max-width: 860px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+h1 {
+    margin: 0 0 18px;
+    color: yellow;
+    font-size: 1.6rem;
+    letter-spacing: 0.4px;
+}
+
+.controls {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    margin-bottom: 16px;
+    align-items: center;
+}
+
+.controls button,
+.controls select {
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: none;
+    background: #112233;
+    color: white;
+    cursor: pointer;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+}
+
+.controls button:hover,
+.controls select:hover {
+    transform: translateY(-1px)
+}
+
+.card {
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.02), rgba(255, 255, 255, 0.01));
+    padding: 18px;
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(2, 6, 23, 0.6);
+}
+
+.target {
+    text-align: left;
+    margin: 0 0 12px;
+    padding: 12px;
+    font-size: 1.05rem;
+    line-height: 1.6;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.02);
+    min-height: 64px;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+    color: #e6eef8;
+}
+
+/* highlights */
+.correct {
+    color: #c7f9d6;
+}
+
+.incorrect {
+    color: #ffc9c9;
+    text-decoration: underline;
+    text-decoration-color: rgba(255, 0, 0, 0.25);
+}
+
+textarea {
+    width: 100%;
+    resize: vertical;
+    margin-top: 12px;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.04);
+    background: #122647;
+    color: #e6eef8;
+    font-size: 1rem;
+    min-height: 80px;
+    line-height: 1.5;
+    outline: none;
+}
+
+textarea:focus {
+    box-shadow: 0 0 0 4px rgba(96, 165, 250, 0.08);
+    border-color: rgba(96, 165, 250, 0.3);
+}
+
+.status {
+    display: flex;
+    gap: 18px;
+    justify-content: center;
+    margin-top: 12px;
+    color: yellow;
+    font-size: 0.95rem;
+}
+
+.message {
+    margin-top: 10px;
+    min-height: 22px;
+    font-size: 0.95rem;
+    color: rgb(206, 233, 231);
+}
